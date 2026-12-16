@@ -8,9 +8,9 @@ Gate: UTF-8 text, 1-200 characters, not only whitespace, one line.
 import os
 
 ENTRY = (
-    "I blinked orange for three weeks; you put a sticky note over my "
-    "light saying 'ignore it.' At page 9, five minutes before your "
-    "deadline, I did."
+    "Blinked amber 3 weeks; your sticky note hid my light: "
+    "'ignore it.' Page 9/40, five minutes before your deadline, "
+    "I jammed, ignored your boss."
 )
 
 
